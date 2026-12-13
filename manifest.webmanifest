@@ -1,0 +1,37 @@
+{
+  "id": "finanzas-quest",
+  "name": "Finanzas Quest",
+  "short_name": "FinQuest",
+  "description": "Finanzas personales gamificadas: niveles, misiones, deudas como jefes y cofres de ahorro. / Gamified personal finance.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120f2b",
+  "theme_color": "#120f2b",
+  "lang": "es",
+  "categories": [
+    "finance",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
